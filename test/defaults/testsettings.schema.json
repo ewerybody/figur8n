@@ -1,0 +1,22 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "floaty": {
+        "type": "number",
+        "default": 15.042,
+        "description": "A floaty float number with some decimals."
+    },
+    "quality": {
+        "default": 85,
+        "type": "integer"
+    },
+    "max_width": 800,
+    "max_height": 600,
+    "maintain_aspect_ratio": true,
+    "is_it_true": false,
+    "fake": true,
+    "basic": "string",
+    "long": "Lorem ipsum bla bla dolor whatever you know what I mean. Totally. For real!",
+    "explode": "🤯",
+    "letters": ["a", "b", "c"],
+    "more_numbers": [1, 2, 3, 42]
+}
